@@ -1,0 +1,222 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Responsive Coffee Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <nav class="navbar">
+        <a href="#" class="nav-logo">
+         <h2 class="logo-text">Coffee</h2>
+        </a>
+        <ul class="nav-menu">
+            <li class="nav-item">
+            <a href="#" class="nav-link">Home</a></li>
+            <li class="nav-item">    
+            <a href="#" class="nav-link">About</a></li>
+            <li class="nav-item">
+            <a href="#" class="nav-link">Menu</a></li>
+            <li class="nav-item">
+            <a href="#" class="nav-link">Testimonials</a></li>
+            <li class="nav-item">
+            <a href="#" class="nav-link">Gallery</a></li>
+            <li class="nav-item">
+            <a href="#" class="nav-link">Contract</a></li>
+        </ul>
+    </nav>
+    </header>
+</body>
+</html> -->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Coffee — Responsive Website</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Coffee<span>House</span></a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Freshly roasted coffee for everyday moments</h1>
+          <p>Handcrafted blends and cozy vibes. Order online or visit our shop.</p>
+          <a href="#menu" class="btn">View Menu</a>
+        </div>
+        <div class="hero-image">
+          <!-- Replace with your own image file -->
+          <img src="image.png" alt="Coffee cup" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Us</h2>
+        <p class="lead">We roast small batches with care. Our beans come from sustainable farms and are roasted to bring out rich, balanced flavors.</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Small-batch Roasts</h3>
+            <p>Every roast is crafted to highlight the bean's character.</p>
+          </div>
+          <div class="card">
+            <h3>Local Shop</h3>
+            <p>A warm place to enjoy coffee and connect.</p>
+          </div>
+          <div class="card">
+            <h3>Online Orders</h3>
+            <p>Get beans delivered to your door.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Menu</h2>
+        <div class="menu-grid">
+          <article class="menu-item">
+            <img src="photo.png.jpg" alt="Espresso">
+            <h4>Espresso</h4>
+            <p>Bold and concentrated. A classic shot.</p>
+            <p class="price">$5</p>
+          </article>
+
+          <article class="menu-item">
+            <img src="images.jpg" alt="Latte">
+            <h4>Latte</h4>
+            <p>Steamed milk with a smooth espresso base.</p>
+            <p class="price">$5</p>
+          </article>
+
+          <article class="menu-item">
+            <img src="images (1).jpg" alt="Cappuccino">
+            <h4>Cappuccino</h4>
+            <p>Equal parts espresso, steamed milk and foam.</p>
+            <p class="price">$8</p>
+          </article>
+
+          <article class="menu-item">
+            <img src="images(2).webp" alt="Filter coffee">
+            <h4>Filter Brew</h4>
+            <p>Clean, aromatic pour-over brew.</p>
+            <p class="price">$15</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BREAKFAST MENU -->
+    <section id="breakfast" class="section">
+      <div class="container">
+        <h2 class="section-title">Breakfast</h2>
+        <div class="menu-grid">
+          <article class="menu-item">
+            <img src="pancake.jpg" alt="Pancakes">
+            <h4>Pancakes</h4>
+            <p>Fluffy pancakes served with syrup and butter.</p>
+            <p class="price">$5</p>
+          </article>
+
+          <article class="menu-item">
+            <img src="omelete.jpg" alt="Omelette">
+            <h4>Omelette</h4>
+            <p>Three-egg omelette with fresh herbs and cheese.</p>
+            <p class="price">$8</p>
+          </article>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery-grid">
+          <img src="gallery.png" alt="">
+          <img src="gallery(2).png" alt="">
+          <img src="gallery.png" alt="">
+          <img src="gallery(2).png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button type="submit" class="btn">Send</button>
+          </form>
+
+          <aside class="contact-info">
+            <h3>Visit us</h3>
+            <p>123 Bean Street, Kathmandu</p>
+            <p>Open daily 7:00 — 19:00</p>
+            <h4>Phone</h4>
+            <p>+977XXXXXXXXXX</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> CoffeeHouse. All rights reserved.</p>
+      <div class="social">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
